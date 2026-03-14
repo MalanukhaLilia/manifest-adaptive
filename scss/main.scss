@@ -1,0 +1,165 @@
+@use 'mixins' as m;
+@use 'vars' as v;
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+ul,
+ol {
+    padding-left: 0;
+    list-style: none;
+}
+
+html,
+body {
+    font-size: 19px;
+    font-family: v.$font-main;
+    color: v.$text-heading;
+
+    @media screen and (max-width: 576px) {
+        font-size: 16px;
+    }
+}
+
+.container {
+    max-width: 1170px;
+    padding: 0 15px;
+    margin: 0 auto;
+}
+
+.flex-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+}
+
+.header {
+    padding: 38px 0;
+
+    @media screen and (max-width: 768px) {
+        padding: 22px 0;
+    }
+}
+
+.title {
+    color: #000;
+
+    &_1 {
+        @include m.font_title(1rem, 1.6, 400, v.$font-accent);
+        text-transform: uppercase;
+        letter-spacing: 0.7em;
+    }
+
+    &_2 {
+        @include m.font_title(3rem, 1.33, 600, v.$font-accent);
+    }
+}
+
+.section {
+    margin-top: 10px;
+}
+
+.article {
+    padding: 30px 0;
+
+    &__title {
+        @include m.font_title(1.75rem, 1.33, 600, v.$font-accent);
+        padding-bottom: 50px;
+    }
+
+    &__img {
+        margin-bottom: 20px;
+    }
+
+    &__img img {
+        display: block;
+        width: 100%;
+        height: auto;
+    }
+
+    &__text {
+        @include m.font_title(1.19rem, 1.6, 400);
+
+        &:not(:last-child) {
+            margin-bottom: 40px; 
+        }
+    }
+}
+
+.footer {
+    padding: 70px 0 50px;
+    margin-top: 60px;
+    background-color: #F4F4F4;
+
+    @include m.tablet {
+        text-align: center;
+    }
+
+    .flex-container {
+        align-items: center;
+        flex-direction: column;
+
+        @include m.tablet {
+            flex-direction: row;
+        }
+    }
+
+    &__copyright {
+        display: flex;
+        justify-content: center;
+        padding-top: 20px;
+        font-size: 14px;
+    }
+}
+
+.contacts {
+    &__title {
+        @include m.font_title(3rem, 1.6, 400, v.$font-accent);
+        padding: 0 0 30px 0;
+    }
+
+    &__link {
+        color: #000;
+        text-decoration: none;
+
+        &:hover {
+            color: v.$text-secondary;
+        }
+    }
+
+    &__item {
+        padding-bottom: 15px;
+    }
+}
+
+.social-medias {
+    display: flex;
+    gap: 23px;
+
+    &__link {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 50px;
+        height: 50px;
+        border: 1px solid #565656;
+        transition: all 0.3s ease;
+        text-decoration: none;
+
+        &:hover {
+            background-color: #565656;
+
+            .social-medias__img {
+                filter: invert(1) brightness(2);
+            }
+        }
+    }
+
+    &__img {
+        transition: filter 0.3s ease;
+    }
+}

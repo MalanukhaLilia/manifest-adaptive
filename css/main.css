@@ -1,0 +1,164 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+ul,
+ol {
+  padding-left: 0;
+  list-style: none;
+}
+
+html,
+body {
+  font-size: 19px;
+  font-family: "Lato", sans-serif;
+  color: #000000;
+}
+@media screen and (max-width: 576px) {
+  html,
+  body {
+    font-size: 16px;
+  }
+}
+
+.container {
+  max-width: 1170px;
+  padding: 0 15px;
+  margin: 0 auto;
+}
+
+.flex-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 30px;
+}
+
+.header {
+  padding: 38px 0;
+}
+@media screen and (max-width: 768px) {
+  .header {
+    padding: 22px 0;
+  }
+}
+
+.title {
+  color: #000;
+}
+.title_1 {
+  font-size: 1rem;
+  line-height: 1.6;
+  font-weight: 400;
+  font-family: "Red Hat Display", sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 0.7em;
+}
+.title_2 {
+  font-size: 3rem;
+  line-height: 1.33;
+  font-weight: 600;
+  font-family: "Red Hat Display", sans-serif;
+}
+
+.section {
+  margin-top: 10px;
+}
+
+.article {
+  padding: 30px 0;
+}
+.article__title {
+  font-size: 1.75rem;
+  line-height: 1.33;
+  font-weight: 600;
+  font-family: "Red Hat Display", sans-serif;
+  padding-bottom: 50px;
+}
+.article__img {
+  margin-bottom: 20px;
+}
+.article__img img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.article__text {
+  font-size: 1.19rem;
+  line-height: 1.6;
+  font-weight: 400;
+  font-family: "Lato", sans-serif;
+}
+.article__text:not(:last-child) {
+  margin-bottom: 40px;
+}
+
+.footer {
+  padding: 70px 0 50px;
+  margin-top: 60px;
+  background-color: #F4F4F4;
+}
+@media screen and (min-width: 768px) {
+  .footer {
+    text-align: center;
+  }
+}
+.footer .flex-container {
+  align-items: center;
+  flex-direction: column;
+}
+@media screen and (min-width: 768px) {
+  .footer .flex-container {
+    flex-direction: row;
+  }
+}
+.footer__copyright {
+  display: flex;
+  justify-content: center;
+  padding-top: 20px;
+  font-size: 14px;
+}
+
+.contacts__title {
+  font-size: 3rem;
+  line-height: 1.6;
+  font-weight: 400;
+  font-family: "Red Hat Display", sans-serif;
+  padding: 0 0 30px 0;
+}
+.contacts__link {
+  color: #000;
+  text-decoration: none;
+}
+.contacts__link:hover {
+  color: #7B7B7B;
+}
+.contacts__item {
+  padding-bottom: 15px;
+}
+
+.social-medias {
+  display: flex;
+  gap: 23px;
+}
+.social-medias__link {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 50px;
+  height: 50px;
+  border: 1px solid #565656;
+  transition: all 0.3s ease;
+  text-decoration: none;
+}
+.social-medias__link:hover {
+  background-color: #565656;
+}
+.social-medias__link:hover .social-medias__img {
+  filter: invert(1) brightness(2);
+}
+.social-medias__img {
+  transition: filter 0.3s ease;
+}/*# sourceMappingURL=main.css.map */
